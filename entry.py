@@ -17,9 +17,9 @@ from scipy.sparse.csgraph import dijkstra
 from scipy.spatial import cKDTree
 from scipy.spatial.distance import cdist
 
-R_COV = 0.98
-DETOUR_TARGET = 1.36
-NEAR_TARGET = 0.765
+R_COV = 0.998
+DETOUR_TARGET = 1.345
+NEAR_TARGET = 0.7656
 
 
 def tsp_2opt(pts):
